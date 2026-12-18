@@ -113,7 +113,7 @@ node index.js
 ## 💬 Got Questions?
 
 * Found a bug? Got an idea?
-  👉 [Open an issue](https://github.com/DalleDai/TradeGPT-Automation-Bot/issues) or [DM DalleDai](https://t.me/dalle_dai)
+  👉 [Open an issue](https://github.com/DalleDaiHQ/TradeGPT-Automation-Bot/issues) or [DM DalleDai](https://t.me/dalle_dai)
 
 ---
 
