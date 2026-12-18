@@ -2,7 +2,7 @@
 
 An automated bot for interacting with **TradeGPT Finance** on the **0G Testnet** — perform swaps, simulate chat, and **earn airdrop points effortlessly**.
 
-> 🧠 Built for the Web3 farming fam by [cryptodai3](https://t.me/cryptodai3)
+> 🧠 Built for the Web3 farming fam by [DalleDai](https://t.me/dalle_dai)
 
 ---
 
@@ -34,7 +34,7 @@ Before you start, make sure you have:
 ### 1️⃣ Clone the repo
 
 ```bash
-git clone https://github.com/DalleDai/TradeGPT-Automation-Bot.git
+git clone https://github.com/DalleDaiHQ/TradeGPT-Automation-Bot.git
 ```
 ```bash
 cd TradeGPT-Automation-Bot
@@ -50,7 +50,7 @@ yarn install
 
 ### 3️⃣ Setup your wallets
 
-Create a `.env` file based on `.env.example`:
+Create a `.env` file in the repo root:
 
 ```ini
 PRIVATE_KEY_1=your_private_key_here
@@ -113,7 +113,7 @@ node index.js
 ## 💬 Got Questions?
 
 * Found a bug? Got an idea?
-  👉 [Open an issue](https://github.com/DalleDai/TradeGPT-Automation-Bot/issues) or [DM cryptodai3](https://t.me/cryptodai3)
+  👉 [Open an issue](https://github.com/DalleDai/TradeGPT-Automation-Bot/issues) or [DM DalleDai](https://t.me/dalle_dai)
 
 ---
 
