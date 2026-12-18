@@ -39,10 +39,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cryptodai3/TradeGPT-Automation-Bot.git"
+    "url": "git+https://github.com/DalleDaiHQ/TradeGPT-Automation-Bot.git"
   },
   "bugs": {
-    "url": "https://github.com/cryptodai3/TradeGPT-Automation-Bot/issues"
+    "url": "https://github.com/DalleDaiHQ/TradeGPT-Automation-Bot/issues"
   },
-  "homepage": "https://github.com/cryptodai3/TradeGPT-Automation-Bot#readme"
+  "homepage": "https://github.com/DalleDaiHQ/TradeGPT-Automation-Bot#readme"
 }
